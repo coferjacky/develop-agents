@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="01HelloAgent/01HelloAgent.csproj" />
+  <Project Path="02BasicAgentApp/02BasicAgentApp.csproj" Id="c85ad88d-4c61-4e58-9788-ef97e8fc8e12" />
+  <Project Path="03Streaming/03Streaming.csproj" Id="04ff9525-7d91-4f18-a7ea-0f61d96c5be9" />
+  <Project Path="04MultTurn/04MultTurn.csproj" Id="162241b5-1461-4a28-a195-f4b02df860ae" />
+  <Project Path="05StructuredOutput/05StructuredOutput.csproj" Id="1e3da8cb-1d13-45dc-9287-e4daa5502bc4" />
+  <Project Path="dotnet-agent/dotnet-agent.csproj" />
+</Solution>
