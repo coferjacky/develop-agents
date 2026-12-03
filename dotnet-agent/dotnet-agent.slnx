@@ -1,4 +1,9 @@
 <Solution>
+  <Folder Name="/MinimalAgent/">
+    <Project Path="G:/代码库/develop-agents-main/develop-agents-main/src/section5-getting-started/MinimalAgent/AppHost/AppHost.csproj" />
+    <Project Path="G:/代码库/develop-agents-main/develop-agents-main/src/section5-getting-started/MinimalAgent/ServiceDefaults/ServiceDefaults.csproj" />
+    <Project Path="G:/代码库/develop-agents-main/develop-agents-main/src/section5-getting-started/MinimalAgent/WebApi/WebApi.csproj" />
+  </Folder>
   <Project Path="01HelloAgent/01HelloAgent.csproj" />
   <Project Path="02BasicAgentApp/02BasicAgentApp.csproj" Id="c85ad88d-4c61-4e58-9788-ef97e8fc8e12" />
   <Project Path="03Streaming/03Streaming.csproj" Id="04ff9525-7d91-4f18-a7ea-0f61d96c5be9" />
