@@ -4,10 +4,18 @@
     <Project Path="G:/代码库/develop-agents-main/develop-agents-main/src/section5-getting-started/MinimalAgent/ServiceDefaults/ServiceDefaults.csproj" />
     <Project Path="G:/代码库/develop-agents-main/develop-agents-main/src/section5-getting-started/MinimalAgent/WebApi/WebApi.csproj" />
   </Folder>
+  <Folder Name="/MinimalAgentWithTools/">
+    <Project Path="09MinmalAgent/AppHost/AppHost.csproj" />
+    <Project Path="09MinmalAgent/ServiceDefaults/ServiceDefaults.csproj" />
+    <Project Path="09MinmalAgent/WebApi/WebApi.csproj" />
+  </Folder>
   <Project Path="01HelloAgent/01HelloAgent.csproj" />
   <Project Path="02BasicAgentApp/02BasicAgentApp.csproj" Id="c85ad88d-4c61-4e58-9788-ef97e8fc8e12" />
   <Project Path="03Streaming/03Streaming.csproj" Id="04ff9525-7d91-4f18-a7ea-0f61d96c5be9" />
   <Project Path="04MultTurn/04MultTurn.csproj" Id="162241b5-1461-4a28-a195-f4b02df860ae" />
   <Project Path="05StructuredOutput/05StructuredOutput.csproj" Id="1e3da8cb-1d13-45dc-9287-e4daa5502bc4" />
+  <Project Path="06FunctionCall/06FunctionCall.csproj" Id="c7c195db-b734-436c-8545-5ea3ab65e432" />
+  <Project Path="07ApproveRequiredFunc/07ApproveRequiredFunc.csproj" Id="fbf56e53-ccca-48bd-bd39-a5b64bdd1277" />
+  <Project Path="08CodeInterpreter/08CodeInterpreter.csproj" Id="1666a322-5f49-4825-b5ed-3490108d6e91" />
   <Project Path="dotnet-agent/dotnet-agent.csproj" />
 </Solution>
