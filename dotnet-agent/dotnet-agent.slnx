@@ -17,5 +17,6 @@
   <Project Path="06FunctionCall/06FunctionCall.csproj" Id="c7c195db-b734-436c-8545-5ea3ab65e432" />
   <Project Path="07ApproveRequiredFunc/07ApproveRequiredFunc.csproj" Id="fbf56e53-ccca-48bd-bd39-a5b64bdd1277" />
   <Project Path="08CodeInterpreter/08CodeInterpreter.csproj" Id="1666a322-5f49-4825-b5ed-3490108d6e91" />
+  <Project Path="09CustomContextProvider/09CustomContextProvider.csproj" Id="f8856789-48da-4233-b77d-5fcff606a8c1" />
   <Project Path="dotnet-agent/dotnet-agent.csproj" />
 </Solution>
