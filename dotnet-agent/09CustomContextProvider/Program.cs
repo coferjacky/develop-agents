@@ -38,6 +38,7 @@ internal sealed class EmployeeProfileProvider : AIContextProvider
     }
 
     public override IReadOnlyList<string> StateKeys => [_sessionState.StateKey];
+   
 
     public EmployeeProfile GetProfile(AgentSession session) => _sessionState.GetOrInitializeState(session);
 
